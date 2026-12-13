@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 publish.py *)",
+      "Bash(python3 /home/user/trading-ideas/studio/publish.py *)",
+      "Bash(python3 tg.py *)",
+      "Bash(python3 /home/user/trading-ideas/studio/tg.py *)",
+      "Bash(python3 ig.py *)",
+      "Bash(python3 /home/user/trading-ideas/studio/ig.py *)",
+      "Bash(git -C /home/user/nitrex-media *)"
+    ]
+  }
+}
